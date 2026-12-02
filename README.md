@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks](https://arxiv.org/abs/2611.37960)
-- [Structural Imagination Spaces: A Formal Theory of Layered Internal Structure](https://arxiv.org/abs/2611.37961)
-- [Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence](https://arxiv.org/abs/2611.37962)
+- [Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search](https://arxiv.org/abs/2612.00002)
+- [Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models](https://arxiv.org/abs/2612.00003)
+- [SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh](https://arxiv.org/abs/2612.00005)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-01 14:11 UTC**
+- 🕒 Last Updated: **2026-12-02 13:32 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
