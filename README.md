@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search](https://arxiv.org/abs/2612.00002)
-- [Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models](https://arxiv.org/abs/2612.00003)
-- [SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh](https://arxiv.org/abs/2612.00005)
+- [Bipartite Edge Recovery in Formalized Mathematics](https://arxiv.org/abs/2612.02458)
+- [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](https://arxiv.org/abs/2612.02459)
+- [Linked flows - accelerating flow matching using instantaneous transformations](https://arxiv.org/abs/2612.02460)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-02 13:32 UTC**
+- 🕒 Last Updated: **2026-12-03 17:47 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
