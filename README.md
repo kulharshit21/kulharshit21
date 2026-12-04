@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Bipartite Edge Recovery in Formalized Mathematics](https://arxiv.org/abs/2612.02458)
-- [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](https://arxiv.org/abs/2612.02459)
-- [Linked flows - accelerating flow matching using instantaneous transformations](https://arxiv.org/abs/2612.02460)
+- [Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies](https://arxiv.org/abs/2612.04367)
+- [MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression](https://arxiv.org/abs/2612.04379)
+- [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-03 17:47 UTC**
+- 🕒 Last Updated: **2026-12-04 12:53 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
