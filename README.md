@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Mixture-of-Chains: Learning Causal Graphs from Human Knowledge](https://arxiv.org/abs/2612.06328)
-- [Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants](https://arxiv.org/abs/2612.06329)
-- [Level of Detail Attention: Allocating Resolution Instead of Sparsity](https://arxiv.org/abs/2612.06330)
+- [Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting](https://arxiv.org/abs/2612.07986)
+- [Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples](https://arxiv.org/abs/2612.07988)
+- [Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks](https://arxiv.org/abs/2612.07991)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-07 06:07 UTC**
+- 🕒 Last Updated: **2026-12-08 09:45 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
