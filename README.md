@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting](https://arxiv.org/abs/2612.07986)
-- [Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples](https://arxiv.org/abs/2612.07988)
-- [Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks](https://arxiv.org/abs/2612.07991)
+- [The Statistical Complexity of Selective State-Space Models](https://arxiv.org/abs/2612.11727)
+- [LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM](https://arxiv.org/abs/2612.11729)
+- [Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment](https://arxiv.org/abs/2612.11730)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-09 01:38 UTC**
+- 🕒 Last Updated: **2026-12-09 23:03 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
