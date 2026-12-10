@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [The Statistical Complexity of Selective State-Space Models](https://arxiv.org/abs/2612.11727)
-- [LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM](https://arxiv.org/abs/2612.11729)
-- [Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment](https://arxiv.org/abs/2612.11730)
+- [Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data](https://arxiv.org/abs/2612.13757)
+- [PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting](https://arxiv.org/abs/2612.13758)
+- [Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery](https://arxiv.org/abs/2612.13759)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-09 23:03 UTC**
+- 🕒 Last Updated: **2026-12-10 12:55 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
