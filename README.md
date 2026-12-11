@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data](https://arxiv.org/abs/2612.13757)
-- [PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting](https://arxiv.org/abs/2612.13758)
-- [Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery](https://arxiv.org/abs/2612.13759)
+- [$f$-Differential Privacy Auditing without Distributional Assumptions](https://arxiv.org/abs/2612.15603)
+- [SafeDecontam: Risk-Controlled Benchmark Decontamination](https://arxiv.org/abs/2612.15610)
+- [Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages](https://arxiv.org/abs/2612.15628)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-10 12:55 UTC**
+- 🕒 Last Updated: **2026-12-11 07:54 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
