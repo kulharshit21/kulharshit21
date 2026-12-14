@@ -61,7 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-
+- [GLSense: Continual WiFi Sensing under Activity and Domain Changes](https://arxiv.org/abs/2612.17504)
+- [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](https://arxiv.org/abs/2612.17505)
+- [Physics-Based Machine Learning: Lecture Notes](https://arxiv.org/abs/2612.17513)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -71,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-13 11:37 UTC**
+- 🕒 Last Updated: **2026-12-14 06:02 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
