@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [GLSense: Continual WiFi Sensing under Activity and Domain Changes](https://arxiv.org/abs/2612.17504)
-- [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](https://arxiv.org/abs/2612.17505)
-- [Physics-Based Machine Learning: Lecture Notes](https://arxiv.org/abs/2612.17513)
+- [Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts](https://arxiv.org/abs/2612.19084)
+- [Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size](https://arxiv.org/abs/2612.19087)
+- [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](https://arxiv.org/abs/2612.19091)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-15 04:26 UTC**
+- 🕒 Last Updated: **2026-12-16 03:26 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
