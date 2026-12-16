@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts](https://arxiv.org/abs/2612.19084)
-- [Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size](https://arxiv.org/abs/2612.19087)
-- [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](https://arxiv.org/abs/2612.19091)
+- [MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms](https://arxiv.org/abs/2612.23039)
+- [H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction](https://arxiv.org/abs/2612.23073)
+- [Deep Latent State Propagation for Autoregressive Transformers](https://arxiv.org/abs/2612.23076)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-16 03:26 UTC**
+- 🕒 Last Updated: **2026-12-16 18:37 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
