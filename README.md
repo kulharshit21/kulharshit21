@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms](https://arxiv.org/abs/2612.23039)
-- [H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction](https://arxiv.org/abs/2612.23073)
-- [Deep Latent State Propagation for Autoregressive Transformers](https://arxiv.org/abs/2612.23076)
+- [Zero Entropy Speculative Decoding](https://arxiv.org/abs/2612.25280)
+- [Neural Posterior Inference by Bayesian-Informed Losses](https://arxiv.org/abs/2612.25367)
+- [A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion](https://arxiv.org/abs/2612.25401)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-17 04:36 UTC**
+- 🕒 Last Updated: **2026-12-17 14:50 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
