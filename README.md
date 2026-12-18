@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Zero Entropy Speculative Decoding](https://arxiv.org/abs/2612.25280)
-- [Neural Posterior Inference by Bayesian-Informed Losses](https://arxiv.org/abs/2612.25367)
-- [A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion](https://arxiv.org/abs/2612.25401)
+- [Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis](https://arxiv.org/abs/2612.27266)
+- [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307)
+- [LeShell: Planning on the Gaussian Shell of LeWorldModel](https://arxiv.org/abs/2612.27309)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **52**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-18 03:53 UTC**
+- 🕒 Last Updated: **2026-12-18 14:39 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
