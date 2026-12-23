@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Is Human Mathematics Learnable Because It Is Compressible?](https://arxiv.org/abs/2612.31380)
-- [UniTra: Learning Unified Transition Representations for Latent World Models](https://arxiv.org/abs/2612.31430)
-- [Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem](https://arxiv.org/abs/2612.31462)
+- [Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction](https://arxiv.org/abs/2612.35532)
+- [Rethinking World Models: Turning Intermediate Results into Premises](https://arxiv.org/abs/2612.35533)
+- [TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators](https://arxiv.org/abs/2612.35534)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-23 04:44 UTC**
+- 🕒 Last Updated: **2026-12-23 15:28 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
