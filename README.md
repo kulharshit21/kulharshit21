@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate](https://arxiv.org/abs/2612.37772)
-- [When Decodable Grid States Fail to Compose](https://arxiv.org/abs/2612.37803)
-- [A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion](https://arxiv.org/abs/2612.37828)
+- [Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4](https://arxiv.org/abs/2612.39772)
+- [Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions](https://arxiv.org/abs/2612.39812)
+- [A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data](https://arxiv.org/abs/2612.39832)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-25 04:35 UTC**
+- 🕒 Last Updated: **2026-12-25 15:27 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
