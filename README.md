@@ -61,9 +61,7 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4](https://arxiv.org/abs/2612.39772)
-- [Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions](https://arxiv.org/abs/2612.39812)
-- [A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data](https://arxiv.org/abs/2612.39832)
+
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +71,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-25 21:05 UTC**
+- 🕒 Last Updated: **2026-12-26 14:39 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
