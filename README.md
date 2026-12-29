@@ -61,7 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-
+- [Training Deep Networks as Teams of Reinforcement Learning Agents](https://arxiv.org/abs/2612.41475)
+- [JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis](https://arxiv.org/abs/2612.41513)
+- [GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations](https://arxiv.org/abs/2612.41519)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -71,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-29 05:52 UTC**
+- 🕒 Last Updated: **2026-12-29 16:11 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
