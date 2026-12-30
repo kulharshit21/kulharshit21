@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Training Deep Networks as Teams of Reinforcement Learning Agents](https://arxiv.org/abs/2612.41475)
-- [JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis](https://arxiv.org/abs/2612.41513)
-- [GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations](https://arxiv.org/abs/2612.41519)
+- [Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models](https://arxiv.org/abs/2612.45397)
+- [Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?](https://arxiv.org/abs/2612.45398)
+- [Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges](https://arxiv.org/abs/2612.45402)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-29 16:11 UTC**
+- 🕒 Last Updated: **2026-12-30 15:54 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
