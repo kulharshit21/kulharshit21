@@ -61,9 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models](https://arxiv.org/abs/2612.45397)
-- [Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?](https://arxiv.org/abs/2612.45398)
-- [Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges](https://arxiv.org/abs/2612.45402)
+- [Rotary Transformers Recognize No New Regular Languages](https://arxiv.org/abs/2612.47198)
+- [EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction](https://arxiv.org/abs/2612.47216)
+- [CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing](https://arxiv.org/abs/2612.47239)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-31 04:57 UTC**
+- 🕒 Last Updated: **2026-12-31 15:57 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
