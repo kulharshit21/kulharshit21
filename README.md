@@ -61,7 +61,9 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-
+- [A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models](https://arxiv.org/abs/2612.49175)
+- [The Value of Feedback in Measuring Model Regressions](https://arxiv.org/abs/2612.49212)
+- [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](https://arxiv.org/abs/2612.49238)
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -71,7 +73,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2027-01-01 05:18 UTC**
+- 🕒 Last Updated: **2027-01-01 16:19 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
