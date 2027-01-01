@@ -61,9 +61,7 @@ harshit = {
 
 ## 🤖 Today's Top ML Papers from ArXiv
 <!-- ARXIV_PAPERS:START -->
-- [Rotary Transformers Recognize No New Regular Languages](https://arxiv.org/abs/2612.47198)
-- [EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction](https://arxiv.org/abs/2612.47216)
-- [CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing](https://arxiv.org/abs/2612.47239)
+
 <!-- ARXIV_PAPERS:END -->
 
 ---
@@ -73,7 +71,7 @@ harshit = {
 - 👤 Public Repos: **54**
 - 👥 Followers: **4**
 - ⭐ Following: **6**
-- 🕒 Last Updated: **2026-12-31 21:45 UTC**
+- 🕒 Last Updated: **2027-01-01 05:18 UTC**
 <!-- GITHUB_STATS:END -->
 
 ---
